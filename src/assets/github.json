@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://picsum.photos/seed/project1/600/400",
+    "title": "Portfolio Website",
+    "description": "Personal portfolio website showcasing projects, skills, and contact information with smooth animations and responsive design.",
+    "tag": ["HTML", "CSS", "JavaScript", "GSAP"],
+    "repoLink": "https://github.com/username/portfolio-website",
+    "demoLink": "https://username-portfolio.netlify.app"
+  },
+  {
+    "id": 2,
+    "image": "https://picsum.photos/seed/project2/600/400",
+    "title": "Todo App",
+    "description": "A simple and efficient todo application with CRUD operations and localStorage persistence.",
+    "tag": ["HTML", "CSS", "JavaScript"],
+    "repoLink": "https://github.com/username/todo-app",
+    "demoLink": null
+  },
+  {
+    "id": 3,
+    "image": "https://picsum.photos/seed/project3/600/400",
+    "title": "Weather App",
+    "description": "Weather forecasting app using a public API to display real-time weather data and forecasts.",
+    "tag": ["JavaScript", "API", "CSS"],
+    "repoLink": "https://github.com/username/weather-app",
+    "demoLink": "https://weatherbyusername.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://picsum.photos/seed/project4/600/400",
+    "title": "React Notes App",
+    "description": "Notes management app built with React featuring add, edit, delete, and search functionality.",
+    "tag": ["React", "JavaScript", "CSS"],
+    "repoLink": "https://github.com/username/react-notes-app",
+    "demoLink": null
+  },
+  {
+    "id": 5,
+    "image": "https://picsum.photos/seed/project5/600/400",
+    "title": "Authentication System",
+    "description": "User authentication system with signup, login, OTP verification, and password reset functionality.",
+    "tag": ["React", "Node.js", "Express", "MongoDB"],
+    "repoLink": "https://github.com/username/auth-system",
+    "demoLink": null
+  },
+  {
+    "id": 6,
+    "image": "https://picsum.photos/seed/project6/600/400",
+    "title": "Mini Figma Design Tool",
+    "description": "A DOM-based design tool inspired by Figma with drag, resize, rotate, layers, and export features.",
+    "tag": ["HTML", "CSS", "JavaScript"],
+    "repoLink": "https://github.com/username/mini-figma-tool",
+    "demoLink": null
+  },
+  {
+    "id": 7,
+    "image": "https://picsum.photos/seed/project7/600/400",
+    "title": "E-commerce Product Page",
+    "description": "Responsive product listing page with filters, sorting, and cart UI.",
+    "tag": ["React", "Tailwind CSS"],
+    "repoLink": "https://github.com/username/ecommerce-product-page",
+    "demoLink": "https://shop-demo.netlify.app"
+  },
+  {
+    "id": 8,
+    "image": "https://picsum.photos/seed/project8/600/400",
+    "title": "Blog REST API",
+    "description": "RESTful API for a blogging platform with authentication and CRUD operations for posts.",
+    "tag": ["Node.js", "Express", "MongoDB", "REST API"],
+    "repoLink": "https://github.com/username/blog-rest-api",
+    "demoLink": null
+  },
+  {
+    "id": 9,
+    "image": "https://picsum.photos/seed/project9/600/400",
+    "title": "QR Menu Management System",
+    "description": "Digital QR-based menu system with admin dashboard and analytics for scans.",
+    "tag": ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+    "repoLink": "https://github.com/username/qr-menu-system",
+    "demoLink": null
+  },
+  {
+    "id": 10,
+    "image": "https://picsum.photos/seed/project10/600/400",
+    "title": "Currency Converter",
+    "description": "Real-time currency converter using fetch API and async/await with clean UI.",
+    "tag": ["JavaScript", "API", "HTML", "CSS"],
+    "repoLink": "https://github.com/username/currency-converter",
+    "demoLink": "https://currency-converter-demo.netlify.app"
+  }
+]

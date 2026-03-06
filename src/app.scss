@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #root{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-image: url("https://images.pexels.com/photos/640781/pexels-photo-640781.jpeg");
+    background-position: center;
+    background-size: cover;
+
+    position: absolute;
+    overflow: hidden;
+}
+
